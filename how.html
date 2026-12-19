@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>איך זה עובד</title>
+<meta name="claude:search" content="Hebrew marketing page explaining how a web studio for building contractors works: the contractor sends a short email about a new lead, and gets back a version of their site focused on that project type. Includes an interactive demo where you pick a project type and see the site headline, highlights and button change, a step-by-step process and FAQ. Exposed concrete texture, brick red, charcoal and safety yellow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.demo{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:900px){.demo{grid-template-columns:minmax(0,1fr)}}
+.msg{background:#fff;color:#14191f;border-radius:12px;border-top:6px solid var(--or);padding:14px 16px;max-width:340px;box-shadow:0 6px 18px rgba(0,0,0,.2);font-size:16px}
+.msg small{display:block;color:#5a6570;font-size:13px;margin-top:6px}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 8px}
+.picks button{min-height:44px;padding:8px 16px;border-radius:2px;border:2px solid #1E1E1E;background:rgba(255,255,255,.55);color:#1E1E1E;font:700 16px "Assistant",sans-serif;cursor:pointer}
+.picks button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:var(--or-ink)}
+.site{background:#fff;color:#14191f;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.site .top{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#e9edf2}
+.site .top i{width:10px;height:10px;border-radius:50%;background:#c8cfd8}
+.site .top span{flex:1;margin-inline-start:10px;background:#fff;border-radius:6px;padding:4px 10px;font-size:13px;color:#4a5560;direction:ltr;text-align:left;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.site .hd{padding:22px 24px 18px;color:#fff;transition:background .3s}
+.site .hd b{display:block;font:900 clamp(22px,2.6vw,30px)/1.1 "Heebo",sans-serif;margin:6px 0 8px}
+.site .bd{padding:18px 24px 22px;display:grid;gap:14px}
+.site .bd h4{margin:0;font:800 15px "Heebo",sans-serif;color:#4a5560}
+.site .proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.site .proj div{border-radius:8px;padding:30px 8px 8px;font-size:13px;font-weight:700;color:#14191f;background:#eef1f5}
+.site .quote{border-inline-start:4px solid var(--or);padding:4px 12px;font-size:15px;color:#33404c}
+.site .go{background:var(--or);color:var(--or-ink);font-weight:800;border-radius:8px;padding:12px;text-align:center}
+.list{display:grid;gap:0;margin-top:28px}
+.li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.li .t{font:900 20px "Heebo",sans-serif;color:var(--brick)}
+@media(max-width:600px){.li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="in">
+  <a class="logo" href="index.html"><b>ס</b>סיתות אתרים</a>
+  <nav aria-label="ניווט ראשי">
+    <a href="index.html">בית</a>
+    <a href="how.html" aria-current="page">איך זה עובד</a>
+    <a href="pricing.html">מחירים</a>
+    <a class="hide-s" href="pricing.html#contact">דברו איתנו</a>
+  </nav>
+</div></header>
+
+<section class="band blue"><div class="in demo">
+  <div>
+    <h1>הודעה אחת ממך. גרסה שלמה של האתר ללקוח.</h1>
+    <p class="lead">ככה זה נראה בפועל. בחר סוג פרויקט וראה איך אותו אתר מחליף כותרת, עבודות, המלצה וכפתור פנייה.</p>
+    <div class="msg"><small style="margin:0 0 6px;font-weight:700">נושא: גרסה ללקוח חדש</small><span id="msg"></span><small>נשלח 08:14 · מענה עד 10:14 · קישור עד מחר 08:14</small></div>
+    <div class="picks" id="picks" role="group" aria-label="סוג פרויקט"></div>
+    <p class="note">דוגמה להמחשה, לא קבלן אמיתי</p>
+  </div>
+  <div class="site" aria-live="polite">
+    <div class="top"><i></i><i></i><i></i><span id="url"></span></div>
+    <div class="hd" id="hd"><span id="kick"></span><b id="head"></b><span id="sub"></span></div>
+    <div class="bd">
+      <h4>עבודות דומות שביצענו</h4>
+      <div class="proj" id="proj"></div>
+      <div class="quote" id="quote"></div>
+      <div class="go" id="go"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>מה משתנה בכל גרסה</h2>
+  <p class="lead">המבנה והמיתוג שלך נשארים. התוכן מסתדר מחדש סביב מה שהלקוח הזה צריך לשמוע.</p>
+  <div class="grid">
+    <div class="card"><h3>הכותרת והמסר</h3><p>משפט פתיחה שמדבר על הפרויקט של הלקוח, לא על "כל סוגי עבודות הבנייה".</p></div>
+    <div class="card"><h3>העבודות בראש העמוד</h3><p>הפרויקטים הכי דומים לשלו, לפי סוג, גודל ואזור, מופיעים ראשונים.</p></div>
+    <div class="card"><h3>היתרונות שחשובים לו</h3><p>ללקוח שיפוץ: לוח זמנים וניקיון. לבנייה פרטית: ליווי מול רשויות ואחריות.</p></div>
+    <div class="card"><h3>ההמלצה הנכונה</h3><p>המלצה מלקוח שעשה איתך עבודה דומה, מהאוסף שלך.</p></div>
+    <div class="card"><h3>הקריאה לפעולה</h3><p>"תיאום סיור בדירה" או "פגישה על התוכניות". הצעד הבא שמתאים לשלב שבו הלקוח נמצא.</p></div>
+    <div class="card"><h3>קישור משלו</h3><p>כתובת נפרדת לכל גרסה, שאפשר לצרף להצעת המחיר או לשלוח ללקוח בכל דרך.</p></div>
+  </div>
+</div></section>
+
+<section class="band con"><div class="in">
+  <h2>מהפנייה ועד הקישור</h2>
+  <div class="list">
+    <div class="li"><span class="t">פנייה נכנסת</span><div><h3>לקוח מתקשר אליך</h3><p class="mute">אתה מבין מה הוא מחפש: סוג עבודה, היקף, אזור ומה מטריד אותו.</p></div></div>
+    <div class="li"><span class="t">דקה ממך</span><div><h3>שולח לנו מייל</h3><p class="mute">כמה מילים מספיקות. אם יש לך תמונות חדשות מעבודה דומה, מצרף. מענה מאיתנו תוך שעתיים.</p></div></div>
+    <div class="li"><span class="t">תוך 24 שעות</span><div><h3>הגרסה מוכנה</h3><p class="mute">אנחנו בוחרים עבודות, מנסחים כותרת ויתרונות, מתאימים המלצה וכפתור פנייה, ושולחים לך לאישור.</p></div></div>
+    <div class="li"><span class="t">אתה שולח</span><div><h3>הקישור יוצא ללקוח</h3><p class="mute">יחד עם הצעת המחיר. הלקוח פותח ורואה קבלן שמתמחה בדיוק במה שהוא צריך.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div>
+    <h2>שאלות שקבלנים שואלים</h2>
+    <p class="lead">לא מצאת תשובה? <a href="pricing.html#contact">דבר איתנו ישירות</a>.</p>
+  </div>
+  <div>
+    <details><summary>זה לא נקרא כמו "לשקר" ללקוח?</summary><p>לא. כל מה שמופיע בגרסה הוא עבודה שעשית באמת והמלצה שקיבלת באמת. אנחנו רק בוחרים מה להראות קודם, בדיוק כמו שאתה עושה כשאתה מספר ללקוח בטלפון על עבודות דומות.</p></details>
+    <details><summary>אני צריך לדעת להשתמש במחשב?</summary><p>לא. מייל של כמה שורות מספיק. את כל העבודה הטכנית אנחנו עושים.</p></details>
+    <details><summary>מה אם אין לי עדיין תמונות טובות?</summary><p>בונים את אתר הבסיס עם מה שיש, ומוסיפים בכל פעם שאתה מסיים עבודה. ככל שהאוסף גדל, הגרסאות נעשות מדויקות יותר.</p></details>
+    <details><summary>כמה גרסאות אפשר לבקש בחודש?</summary><p>בריטיינר אין הגבלה. כל פנייה שאתה ניגש אליה יכולה לקבל גרסה משלה, תוך 24 שעות.</p></details>
+    <details><summary>אפשר אתר בלי הגרסאות?</summary><p>כן. אתר סטטי מקצועי, בתשלום חד פעמי, בלי התחייבות חודשית. אפשר להצטרף לריטיינר מתי שתרצה.</p></details>
+    <details><summary>הגרסה הרגילה של האתר נשארת?</summary><p>כן. האתר הראשי נשאר כמו שהוא, עם כל העבודות. הגרסאות הן קישורים נוספים שאתה שולח ללקוחות ספציפיים.</p></details>
+  </div>
+</div></section>
+
+<section class="band blue"><div class="in" style="text-align:center">
+  <h2>מוכן שהאתר יתחיל לעבוד בשבילך?</h2>
+  <p class="lead" style="margin-inline:auto">אתר בסיס, ואם תרצה, ריטיינר חודשי עם גרסאות ממוקדות.</p>
+  <div class="ctas" style="justify-content:center"><a class="btn or" href="pricing.html">לחבילות ולמחירים</a></div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="in">
+  <span>סיתות אתרים · אתרים לקבלנים, מסותתים לכל לקוח כמו אבן למקומה · <bdi dir="ltr">situtsites.co.il</bdi></span>
+  <span><a href="index.html">בית</a> · <a href="pricing.html">מחירים</a> · <a href="pricing.html#contact">יצירת קשר</a></span>
+</div></footer>
+
+<script>
+{
+const T=[
+ {k:'שיפוץ דירה',url:'ab-build.co.il/shiputz',c:'#1d4f91',kick:'שיפוצים בגוש דן',head:'משפצים את הדירה שלכם בזמן, ומשאירים אותה נקייה כל ערב',sub:'לוח זמנים כתוב מראש וקבלן אחד שאחראי על הכול.',p:[['שיפוץ 4 חדרים, רמת גן','#e5ded2'],['מטבח ואמבטיה, גבעתיים','#cfe3ee'],['ריצוף וחשמל, פתח תקווה','#e9e4dc']],q:'"סיימו שבוע לפני הזמן שהבטיחו, והדירה הייתה נקייה כל ערב."',go:'תיאום סיור בדירה',m:'יש לי לקוח לשיפוץ דירת 4 חדרים ברמת גן, חשוב לו לוח זמנים. אפשר גרסה?'},
+ {k:'בנייה פרטית',url:'ab-build.co.il/bayit-prati',c:'#2e6b3f',kick:'בנייה פרטית',head:'הבית הפרטי שלכם, מההיתר ועד המפתח',sub:'ליווי צמוד מול אדריכל, מהנדס ורשויות, ואחריות כתובה.',p:[['וילה דו קומתית, כפר יונה','#d8e8cf'],['בית חד קומתי, מושב','#cfe3ee'],['תוספת קומה, הוד השרון','#e5ded2']],q:'"ליוו אותנו מול העירייה כשאנחנו לא הבנו כלום. היום אנחנו גרים בבית."',go:'פגישת היכרות על התוכניות',m:'לקוח בונה בית פרטי במושב, עוד לפני היתר. צריך גרסה שמראה ליווי מול רשויות.'},
+ {k:'תוספת בנייה',url:'ab-build.co.il/tosefet',c:'#8a4b1c',kick:'הרחבות ותוספות',head:'עוד חדר, עוד קומה, בלי לעזוב את הבית',sub:'עבודה בשלבים, הפרדה מאזור המגורים, תכנון מראש של כל רעש ואבק.',p:[['ממ"ד וחדר נוסף, רעננה','#e9e4dc'],['תוספת קומה, נתניה','#cfe3ee'],['הרחבת סלון, כפר סבא','#e5ded2']],q:'"גרנו בבית כל העבודה. ידענו כל בוקר מה עומד לקרות."',go:'בדיקת היתכנות לתוספת',m:'לקוח רוצה להוסיף ממ"ד וחדר, גר בבית בזמן העבודה. אפשר גרסה?'},
+ {k:'מסחרי ומשרדים',url:'ab-build.co.il/misradim',c:'#33404c',kick:'עבודות מסחריות',head:'משרד מוכן לעבודה בתאריך שסגרנו, בלי לעצור את העסק',sub:'עבודות לילה וסופי שבוע, ממשק אחד מול ההנהלה.',p:[['קומת משרדים, הרצליה','#dde3ea'],['סניף קמעונאי, ראשון','#e9e4dc'],['מרפאה, פתח תקווה','#cfe3ee']],q:'"פתחנו את הסניף בתאריך המתוכנן, כולל כל האישורים."',go:'שיחה עם מנהל פרויקט',m:'פנייה ממשרד הנהלת חשבונות, 300 מ"ר, חייבים לסיים עד ספטמבר.'}
+];
+const $=i=>document.getElementById(i);
+const picks=$('picks');
+picks.innerHTML=T.map((t,i)=>`<button type="button" id="pick${i}" data-i="${i}" aria-pressed="${i==0}">${t.k}</button>`).join('');
+function show(i){
+ const t=T[i];
+ $('url').textContent=t.url;$('hd').style.background=t.c;
+ $('kick').textContent=t.kick;$('head').textContent=t.head;$('sub').textContent=t.sub;
+ $('proj').innerHTML=t.p.map(p=>`<div style="background:${p[1]}">${p[0]}</div>`).join('');
+ $('quote').textContent=t.q;$('go').textContent=t.go;
+ $('msg').textContent=t.m;
+ picks.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+}
+picks.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+show(0);
+}
+</script>
+</body>
+</html>

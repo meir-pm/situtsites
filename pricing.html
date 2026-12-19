@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מחירים והצטרפות</title>
+<meta name="claude:search" content="Hebrew pricing and sign-up page for a website service for building contractors: a one-time base site and an optional monthly retainer with project-focused site versions. Includes a payment-split calculator of up to six payments, pricing FAQ and a contact form that prepares an email. Exposed concrete texture, brick red, charcoal and safety yellow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.calc{grid-template-columns:minmax(0,1fr)}}
+.pays{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.pays button{width:52px;height:52px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 20px "Heebo",sans-serif;cursor:pointer}
+.pays button[aria-pressed=true]{background:var(--bp);border-color:var(--bp);color:#fff}
+.bars{display:grid;gap:6px;margin-top:8px}
+.bars div{height:34px;border-radius:6px;background:var(--bp);color:#fff;display:flex;align-items:center;padding-inline:12px;font-weight:700;font-size:15px;white-space:nowrap}
+.res{font:900 clamp(40px,6vw,60px)/1 "Heebo",sans-serif}
+.res small{font-size:20px;color:var(--mute);font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="in">
+  <a class="logo" href="index.html"><b>ס</b>סיתות אתרים</a>
+  <nav aria-label="ניווט ראשי">
+    <a href="index.html">בית</a>
+    <a href="how.html">איך זה עובד</a>
+    <a href="pricing.html" aria-current="page">מחירים</a>
+    <a class="hide-s" href="#contact">דברו איתנו</a>
+  </nav>
+</div></header>
+
+<section class="band blue"><div class="in">
+  <h1>מחיר אחד ברור. בלי הפתעות.</h1>
+  <p class="lead">מתחילים באתר בסיס מקצועי. מי שרוצה שהאתר ימשיך לעבוד בשבילו מול כל לקוח, מוסיף ריטיינר חודשי. הכול ניתן לחלוקה עד 6 תשלומים.</p>
+
+  <div class="plans">
+    <div class="plan">
+      <h3>אתר בסיס</h3>
+      <p class="mute" style="margin:0">אתר מקצועי משלך, בתשלום חד פעמי. מתאים גם למי שרוצה אתר סטטי בלבד.</p>
+      <div class="price">3,600 ₪ <small>+ מע"מ</small></div>
+      <p class="mute" style="margin:0">או 6 תשלומים של 600 ₪ + מע"מ</p>
+      <p class="note" style="margin:6px 0 0">* המחיר למי שיש כבר לוגו ותוכן בסיסי (טקסטים ותמונות) לעסק</p>
+      <ul>
+        <li>עיצוב לפי המיתוג והסגנון של העסק שלך</li>
+        <li>גלריית עבודות מסודרת לפי סוגי פרויקטים</li>
+        <li>עמוד אודות, צוות והמלצות</li>
+        <li>כפתור וואטסאפ וטופס פנייה</li>
+        <li>מותאם לנייד, שם רוב הלקוחות פותחים קישור</li>
+        <li>בנוי מראש כך שאפשר להוסיף גרסאות ממוקדות בהמשך</li>
+      </ul>
+      <a class="btn ghost" href="#contact" data-plan="אתר בסיס">אני רוצה אתר בסיס</a>
+    </div>
+
+    <div class="plan hot">
+      <span class="ribbon">הטוויסט</span>
+      <h3 style="margin-top:12px">אתר בסיס + ריטיינר ממוקד</h3>
+      <p class="mute" style="margin:0">האתר מתאים את עצמו לכל לקוח. אתה כותב, אנחנו מכינים.</p>
+      <div class="price">340 ₪ <small>לחודש + מע"מ</small></div>
+      <p class="mute" style="margin:0">בנוסף לאתר הבסיס</p>
+      <ul>
+        <li>גרסאות ממוקדות לפי הפרויקט שאתה ניגש אליו, בלי הגבלה בחודש</li>
+        <li>כל גרסה מוכנה תוך 24 שעות</li>
+        <li>קישור נפרד לכל גרסה, לצרף להצעת מחיר</li>
+        <li>הוספת עבודות ותמונות חדשות לאתר</li>
+        <li>עדכוני טקסטים, שירותים ופרטים</li>
+        <li>מענה למייל תוך שעתיים, בלי מערכות ובלי טפסים</li>
+      </ul>
+      <a class="btn or" href="#contact" data-plan="אתר + ריטיינר">אני רוצה אתר עם ריטיינר</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in calc">
+  <div>
+    <h2>תבחר איך לשלם</h2>
+    <p class="lead">אתר הבסיס ניתן לחלוקה עד 6 תשלומים, באותו מחיר.</p>
+    <div class="pays" id="pays" role="group" aria-label="מספר תשלומים"></div>
+    <div class="res" id="res"></div>
+    <p class="mute" id="vat" style="margin-top:8px"></p>
+    <p class="note" style="margin:0">* מחיר אתר הבסיס למי שיש כבר לוגו ותוכן בסיסי</p>
+  </div>
+  <div class="bars" id="bars" aria-hidden="true"></div>
+</div></section>
+
+<section class="band con"><div class="in two">
+  <div>
+    <h2>שאלות על המחיר</h2>
+    <p class="lead">המטרה: שתדע בדיוק על מה אתה משלם לפני שמתחילים.</p>
+  </div>
+  <div>
+    <details><summary>חייבים לקחת ריטיינר?</summary><p>לא. אפשר לקנות אתר בסיס בלבד ולהישאר עם אתר סטטי. אפשר להצטרף לריטיינר גם אחרי שהאתר עולה.</p></details>
+    <details><summary>למה לא עושים גרסת ניסיון בחינם?</summary><p>כי כל גרסה ממוקדת היא עבודה אמיתית: בחירת עבודות, ניסוח, התאמה ובדיקה. אנחנו עובדים עם קבלנים שמתייחסים לאתר כמו לכלי עבודה, ובמקום חינם נתנו מחיר הוגן לאתר הבסיס ופריסה לתשלומים.</p></details>
+    <details><summary>מה ההבדל בין עדכון רגיל לגרסה ממוקדת?</summary><p>עדכון משנה את האתר הראשי, למשל עבודה חדשה בגלריה. גרסה ממוקדת היא קישור נפרד שבנוי סביב לקוח אחד וסוג הפרויקט שלו, בלי לגעת באתר הראשי.</p></details>
+    <details><summary>המחירים כוללים מע"מ?</summary><p>לא. כל המחירים בעמוד הם לפני מע"מ.</p></details>
+  </div>
+</div></section>
+
+<section class="band blue" id="contact"><div class="in two">
+  <div>
+    <h2>נדבר על האתר שלך</h2>
+    <p class="lead">ספר לנו בכמה מילים על העסק ועל סוג העבודות שאתה מחפש. אנחנו עונים על כל מייל תוך שעתיים.</p>
+  </div>
+  <form id="f" novalidate>
+    <div class="row2">
+      <label>שם<input id="name" name="name" autocomplete="name" required></label>
+      <label>טלפון<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+    </div>
+    <div class="row2">
+      <label>שם העסק<input id="biz" name="biz" autocomplete="organization"></label>
+      <label>מה מעניין אותך<select id="plan" name="plan"><option>אתר + ריטיינר</option><option>אתר בסיס</option><option>עוד לא בטוח</option></select></label>
+    </div>
+    <label>איזה עבודות אתה מבצע<textarea id="work" name="work" rows="3" placeholder="למשל: שיפוצי דירות ובנייה פרטית במרכז"></textarea></label>
+    <button class="btn or" type="submit">הכן מייל</button>
+    <div class="out" id="out" aria-live="polite">
+      <p style="margin:0 0 10px;font-weight:700">המייל מוכן. אפשר לשלוח אותו ישירות או להעתיק:</p>
+      <p id="txt" style="white-space:pre-line;margin:0 0 14px"></p>
+      <div class="ctas" style="margin-top:0"><a class="btn or" id="wa" href="#" hidden>שליחה במייל</a><button class="btn ghost" type="button" id="copy">העתקה</button></div>
+    </div>
+  </form>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="in">
+  <span>סיתות אתרים · אתרים לקבלנים, מסותתים לכל לקוח כמו אבן למקומה · <bdi dir="ltr">situtsites.co.il</bdi></span>
+  <span><a href="index.html">בית</a> · <a href="how.html">איך זה עובד</a></span>
+</div></footer>
+
+<script>
+{
+const BASE=3600,VAT=0.18,MAIL='hello@situtsites.co.il';
+const $=i=>document.getElementById(i);
+const f=n=>n.toLocaleString('he-IL',{maximumFractionDigits:0});
+const pays=$('pays');
+pays.innerHTML=[1,2,3,4,5,6].map(n=>`<button type="button" id="pay${n}" data-n="${n}" aria-pressed="${n==6}" aria-label="${n} תשלומים">${n}</button>`).join('');
+function calc(n){
+ const per=BASE/n;
+ $('res').innerHTML=`${f(per)} ₪ <small>${n==1?'תשלום אחד':'× '+n+' תשלומים'} + מע"מ</small>`;
+ $('vat').textContent=`כולל מע"מ: ${f(per*(1+VAT))} ₪ לתשלום, ${f(BASE*(1+VAT))} ₪ בסך הכול (לפי מע"מ 18%)`;
+ $('bars').innerHTML=Array.from({length:n},(_,i)=>`<div style="width:${40+60/n}%">${n==1?'תשלום אחד':'תשלום '+(i+1)} · ${f(per)} ₪</div>`).join('');
+ pays.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==n));
+}
+pays.addEventListener('click',e=>{const b=e.target.closest('button');if(b)calc(+b.dataset.n)});
+calc(6);
+
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('plan').value=a.dataset.plan}));
+
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ if(!$('name').value.trim()||!$('phone').value.trim()){($('name').value.trim()?$('phone'):$('name')).focus();return}
+ const t=`היי, אני ${$('name').value.trim()}${$('biz').value.trim()?' מ'+$('biz').value.trim():''}.\nמתעניין ב: ${$('plan').value}.\n${$('work').value.trim()?'העבודות שלי: '+$('work').value.trim()+'\n':''}טלפון: ${$('phone').value.trim()}`;
+ $('txt').textContent=t;
+ if(MAIL){$('wa').href=`mailto:${MAIL}?subject=${encodeURIComponent('פנייה מהאתר: '+$('plan').value)}&body=${encodeURIComponent(t)}`;$('wa').hidden=false;$('txt').textContent=t+'\n\nלכתובת: '+MAIL}
+ $('out').classList.add('on');
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('txt').textContent);$('copy').textContent='הועתק'}catch(_){$('copy').textContent='סמנו והעתיקו ידנית'}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
