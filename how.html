@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>איך זה עובד</title>
+<title>איך זה עובד | סיתות אתרים</title>
 <meta name="claude:search" content="Hebrew marketing page explaining how a web studio for building contractors works: the contractor sends a short email about a new lead, and gets back a version of their site focused on that project type. Includes an interactive demo where you pick a project type and see the site headline, highlights and button change, a step-by-step process and FAQ. Exposed concrete texture, brick red, charcoal and safety yellow.">
+<meta name="description" content="שולחים לנו מייל קצר על ליד חדש, ותוך 24 שעות מקבלים גרסה של האתר שממוקדת בסוג הפרויקט שלו. ככה זה עובד, שלב אחרי שלב, עם הדגמה חיה.">
+<link rel="canonical" href="https://situtsites.co.il/how.html">
+<meta name="theme-color" content="#1E1E1E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="סיתות אתרים">
+<meta property="og:title" content="איך זה עובד | סיתות אתרים">
+<meta property="og:description" content="שולחים לנו מייל קצר על ליד חדש, ותוך 24 שעות מקבלים גרסה של האתר שממוקדת בסוג הפרויקט שלו. ככה זה עובד, שלב אחרי שלב, עם הדגמה חיה.">
+<meta property="og:url" content="https://situtsites.co.il/how.html">
+<meta property="og:image" content="https://situtsites.co.il/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@800;900&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -36,6 +47,7 @@
 </head>
 <body>
 
+<a class="skip" href="#main">דלגו לתוכן</a>
 <header class="nav"><div class="in">
   <a class="logo" href="index.html"><b>ס</b>סיתות אתרים</a>
   <nav aria-label="ניווט ראשי">
@@ -46,7 +58,7 @@
   </nav>
 </div></header>
 
-<section class="band blue"><div class="in demo">
+<section id="main" class="band blue"><div class="in demo">
   <div>
     <h1>הודעה אחת ממך. גרסה שלמה של האתר ללקוח.</h1>
     <p class="lead">ככה זה נראה בפועל. בחר סוג פרויקט וראה איך אותו אתר מחליף כותרת, עבודות, המלצה וכפתור פנייה.</p>
@@ -112,7 +124,7 @@
 
 <footer class="band" style="padding-block:28px"><div class="in">
   <span>סיתות אתרים · אתרים לקבלנים, מסותתים לכל לקוח כמו אבן למקומה · <bdi dir="ltr">situtsites.co.il</bdi></span>
-  <span><a href="index.html">בית</a> · <a href="pricing.html">מחירים</a> · <a href="pricing.html#contact">יצירת קשר</a></span>
+  <span><a href="index.html">בית</a> · <a href="pricing.html">מחירים</a> · <a href="pricing.html#contact">יצירת קשר</a> · <a href="accessibility.html">הצהרת נגישות</a></span>
 </div></footer>
 
 <script>
@@ -139,5 +151,6 @@ picks.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(
 show(0);
 }
 </script>
+<script src="a11y.js"></script>
 </body>
 </html>
