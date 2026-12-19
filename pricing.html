@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>מחירים והצטרפות | סיתות אתרים</title>
-<meta name="claude:search" content="Hebrew pricing and sign-up page for a website service for building contractors: a one-time base site and an optional monthly retainer with project-focused site versions. Includes a payment-split calculator of up to six payments, pricing FAQ and a contact form that prepares an email. Exposed concrete texture, brick red, charcoal and safety yellow.">
-<meta name="description" content="אתר בסיס לקבלנים במחיר חד-פעמי, וריטיינר חודשי עם גרסאות ממוקדות ללא הגבלה. עד 6 תשלומים. השאירו פרטים ונחזור אליכם תוך 2 שעות.">
+<meta name="claude:search" content="Hebrew pricing and sign-up page for a website service for building contractors: a one-time base site and an optional monthly retainer with project-focused pages. Includes pricing FAQ and a contact form that prepares an email. Exposed concrete texture, brick red, charcoal and safety yellow.">
+<meta name="description" content="אתר בסיס לקבלנים במחיר חד-פעמי, וריטיינר חודשי עם עמוד ממוקד לכל פרויקט, ללא הגבלה. עד 6 תשלומים. השאירו פרטים ונחזור אליכם תוך 2 שעות.">
 <link rel="canonical" href="https://situtsites.co.il/pricing.html">
 <meta name="theme-color" content="#1E1E1E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="סיתות אתרים">
 <meta property="og:title" content="מחירים והצטרפות | סיתות אתרים">
-<meta property="og:description" content="אתר בסיס לקבלנים במחיר חד-פעמי, וריטיינר חודשי עם גרסאות ממוקדות ללא הגבלה. עד 6 תשלומים. השאירו פרטים ונחזור אליכם תוך 2 שעות.">
+<meta property="og:description" content="אתר בסיס לקבלנים במחיר חד-פעמי, וריטיינר חודשי עם עמוד ממוקד לכל פרויקט, ללא הגבלה. עד 6 תשלומים. השאירו פרטים ונחזור אליכם תוך 2 שעות.">
 <meta property="og:url" content="https://situtsites.co.il/pricing.html">
 <meta property="og:image" content="https://situtsites.co.il/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,15 +20,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@800;900&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
-@media(max-width:820px){.calc{grid-template-columns:minmax(0,1fr)}}
-.pays{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.pays button{width:52px;height:52px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:800 20px "Heebo",sans-serif;cursor:pointer}
-.pays button[aria-pressed=true]{background:var(--bp);border-color:var(--bp);color:#fff}
-.bars{display:grid;gap:6px;margin-top:8px}
-.bars div{height:34px;border-radius:6px;background:var(--bp);color:#fff;display:flex;align-items:center;padding-inline:12px;font-weight:700;font-size:15px;white-space:nowrap}
-.res{font:900 clamp(40px,6vw,60px)/1 "Heebo",sans-serif}
-.res small{font-size:20px;color:var(--mute);font-weight:700}
+.base-line{margin:14px 0 0;font:800 20px "Heebo",sans-serif;color:var(--ink)}
+.plus{margin:2px 0 0;font:800 16px "Heebo",sans-serif;color:var(--brick)}
 </style>
 </head>
 <body>
@@ -61,7 +54,7 @@
         <li>עמוד אודות, צוות והמלצות</li>
         <li>כפתור וואטסאפ וטופס פנייה</li>
         <li>מותאם לנייד, שם רוב הלקוחות פותחים קישור</li>
-        <li>בנוי מראש כך שאפשר להוסיף גרסאות ממוקדות בהמשך</li>
+        <li>בנוי מראש כך שאפשר להוסיף עמודים ממוקדים בהמשך</li>
       </ul>
       <a class="btn ghost" href="#contact" data-plan="אתר בסיס">אני רוצה אתר בסיס</a>
     </div>
@@ -69,13 +62,15 @@
     <div class="plan hot">
       <span class="ribbon">הטוויסט</span>
       <h3 style="margin-top:12px">אתר בסיס + ריטיינר ממוקד</h3>
-      <p class="mute" style="margin:0">האתר מתאים את עצמו לכל לקוח. אתה כותב, אנחנו מכינים.</p>
-      <div class="price">340 ₪ <small>לחודש + מע"מ</small></div>
-      <p class="mute" style="margin:0">בנוסף לאתר הבסיס</p>
+      <p class="mute" style="margin:0">לכל לקוח עמוד שמדבר על הפרויקט שלו. אתה כותב, אנחנו מכינים.</p>
+      <p class="base-line">אתר בסיס 3,600 ₪ + מע"מ</p>
+      <p class="plus">ובנוסף</p>
+      <div class="price" style="margin-top:2px">340 ₪ <small>לחודש + מע"מ</small></div>
+      <p class="note" style="margin:6px 0 0">* מחיר אתר הבסיס למי שיש כבר לוגו ותוכן בסיסי (טקסטים ותמונות) לעסק</p>
       <ul>
-        <li>גרסאות ממוקדות לפי הפרויקט שאתה ניגש אליו, בלי הגבלה בחודש</li>
-        <li>כל גרסה מוכנה תוך 24 שעות</li>
-        <li>קישור נפרד לכל גרסה, לצרף להצעת מחיר</li>
+        <li>עמוד ממוקד לכל פרויקט שאתה ניגש אליו, בלי הגבלה בחודש</li>
+        <li>כל עמוד מוכן תוך 24 שעות</li>
+        <li>כל עמוד נשאר באתר ומופיע בגוגל, עם קישור לצרף להצעת מחיר</li>
         <li>הוספת עבודות ותמונות חדשות לאתר</li>
         <li>עדכוני טקסטים, שירותים ופרטים</li>
         <li>מענה למייל תוך שעתיים, בלי מערכות ובלי טפסים</li>
@@ -85,18 +80,6 @@
   </div>
 </div></section>
 
-<section class="band"><div class="in calc">
-  <div>
-    <h2>תבחר איך לשלם</h2>
-    <p class="lead">אתר הבסיס ניתן לחלוקה עד 6 תשלומים, באותו מחיר.</p>
-    <div class="pays" id="pays" role="group" aria-label="מספר תשלומים"></div>
-    <div class="res" id="res"></div>
-    <p class="mute" id="vat" style="margin-top:8px"></p>
-    <p class="note" style="margin:0">* מחיר אתר הבסיס למי שיש כבר לוגו ותוכן בסיסי</p>
-  </div>
-  <div class="bars" id="bars" aria-hidden="true"></div>
-</div></section>
-
 <section class="band con"><div class="in two">
   <div>
     <h2>שאלות על המחיר</h2>
@@ -104,8 +87,8 @@
   </div>
   <div>
     <details><summary>חייבים לקחת ריטיינר?</summary><p>לא. אפשר לקנות אתר בסיס בלבד ולהישאר עם אתר סטטי. אפשר להצטרף לריטיינר גם אחרי שהאתר עולה.</p></details>
-    <details><summary>למה לא עושים גרסת ניסיון בחינם?</summary><p>כי כל גרסה ממוקדת היא עבודה אמיתית: בחירת עבודות, ניסוח, התאמה ובדיקה. אנחנו עובדים עם קבלנים שמתייחסים לאתר כמו לכלי עבודה, ובמקום חינם נתנו מחיר הוגן לאתר הבסיס ופריסה לתשלומים.</p></details>
-    <details><summary>מה ההבדל בין עדכון רגיל לגרסה ממוקדת?</summary><p>עדכון משנה את האתר הראשי, למשל עבודה חדשה בגלריה. גרסה ממוקדת היא קישור נפרד שבנוי סביב לקוח אחד וסוג הפרויקט שלו, בלי לגעת באתר הראשי.</p></details>
+    <details><summary>למה לא עושים עמוד ניסיון בחינם?</summary><p>כי כל עמוד ממוקד הוא עבודה אמיתית: בחירת עבודות, ניסוח, התאמה ובדיקה. אנחנו עובדים עם קבלנים שמתייחסים לאתר כמו לכלי עבודה, ובמקום חינם נתנו מחיר הוגן לאתר הבסיס ופריסה לתשלומים.</p></details>
+    <details><summary>מה ההבדל בין עדכון רגיל לעמוד ממוקד?</summary><p>עדכון משנה משהו שכבר קיים, למשל עבודה חדשה בגלריה. עמוד ממוקד נבנה סביב סוג הפרויקט של לקוח שאתה ניגש אליו. אתה שולח לו קישור לעמוד עם הצעת המחיר, והעמוד נשאר באתר וממשיך להביא לקוחות מגוגל.</p></details>
     <details><summary>המחירים כוללים מע"מ?</summary><p>לא. כל המחירים בעמוד הם לפני מע"מ.</p></details>
   </div>
 </div></section>
@@ -141,21 +124,8 @@
 
 <script>
 {
-const BASE=3600,VAT=0.18,MAIL='hello@situtsites.co.il';
+const MAIL='hello@situtsites.co.il';
 const $=i=>document.getElementById(i);
-const f=n=>n.toLocaleString('he-IL',{maximumFractionDigits:0});
-const pays=$('pays');
-pays.innerHTML=[1,2,3,4,5,6].map(n=>`<button type="button" id="pay${n}" data-n="${n}" aria-pressed="${n==6}" aria-label="${n} תשלומים">${n}</button>`).join('');
-function calc(n){
- const per=BASE/n;
- $('res').innerHTML=`${f(per)} ₪ <small>${n==1?'תשלום אחד':'× '+n+' תשלומים'} + מע"מ</small>`;
- $('vat').textContent=`כולל מע"מ: ${f(per*(1+VAT))} ₪ לתשלום, ${f(BASE*(1+VAT))} ₪ בסך הכול (לפי מע"מ 18%)`;
- $('bars').innerHTML=Array.from({length:n},(_,i)=>`<div style="width:${40+60/n}%">${n==1?'תשלום אחד':'תשלום '+(i+1)} · ${f(per)} ₪</div>`).join('');
- pays.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==n));
-}
-pays.addEventListener('click',e=>{const b=e.target.closest('button');if(b)calc(+b.dataset.n)});
-calc(6);
-
 document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('plan').value=a.dataset.plan}));
 
 $('f').addEventListener('submit',e=>{
