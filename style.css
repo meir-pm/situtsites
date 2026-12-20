@@ -27,7 +27,7 @@ h2{color:var(--brick)}
 
 /* nav */
 header.nav{position:sticky;top:0;z-index:20;background:var(--char);color:#fff}
-header.nav::after{content:"";display:block;height:8px;background:repeating-linear-gradient(-45deg,#FFC20E 0 14px,#1E1E1E 14px 28px)}
+header.nav::after{content:"";display:block;height:5px;background:var(--brick)}
 .nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;color:#fff}
 .logo img{display:block;height:40px;width:auto}
