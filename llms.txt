@@ -15,3 +15,8 @@
 - [אתר שמותאם לכל לקוח](https://situtsites.co.il/tailored-contractor-website.html): מה זה אתר מותאם לכל לקוח של קבלן, מה משתנה בכל גרסה ולמה זה עובד
 - [שיווק לקבלנים: קידום אורגני מול ממומן](https://situtsites.co.il/organic-marketing-contractors.html): למה לדעתנו קבלנים צריכים להשקיע בקידום אורגני ולא רק בפרסום ממומן
 - [מדריכים לקבלנים](https://situtsites.co.il/guides.html): רשימת כל המדריכים
+- [אתרים לכל סוג קבלן](https://situtsites.co.il/contractors.html): עמוד ראשי לפי תחום
+- [אתר לקבלן ראשי](https://situtsites.co.il/general-contractor-website.html): מה יזמים, בעלי קרקע ודיירים בודקים בקבלן ראשי
+- [אתר לקבלן חשמל](https://situtsites.co.il/electrician-website.html): מה לקוחות בודקים לפני שהם מזמינים חשמלאי
+- [אתר לקבלן אינסטלציה](https://situtsites.co.il/plumber-website.html): איך אתר הופך פנייה דחופה ללקוח קבוע
+- [אתר לקבלן שלד](https://situtsites.co.il/structure-contractor-website.html): איך קבלן שלד מראה יכולת, דיוק ועמידה בזמנים
