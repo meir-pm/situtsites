@@ -143,3 +143,15 @@ footer a{color:#fff}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:3px;box-shadow:0 0 0 6px var(--char)}
 .contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:1.05rem}
 .contact-list a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* UX pass, Dec 20 */
+.nav nav a.nav-cta{background:var(--or);color:var(--or-ink);font-weight:800}
+.nav nav a.nav-cta:hover{background:#ffcf3f;color:var(--or-ink)}
+.g3{margin-top:28px}
+@media(min-width:821px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.demo-cap{text-align:center;margin:44px auto 0;color:#1E1E1E;opacity:1;font-weight:700;font-size:14px}
+.trades{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.trades a{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:#fff;border:2px solid var(--brick);border-radius:2px;color:var(--brick);font:800 17px "Heebo",sans-serif;text-decoration:none}
+.trades a:hover{background:var(--brick);color:#fff}
+@media(max-width:480px){.logo span{display:block;font-size:11px;padding-inline-start:6px}.logo img{height:28px}.nav nav a.nav-cta{padding:10px 8px}}
+@media(max-width:720px){footer.band a{display:inline-block;padding:10px 2px;line-height:1.3}}
