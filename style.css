@@ -135,3 +135,5 @@ footer a{color:#fff}
 .skip{position:absolute;inset-inline-start:12px;top:-60px;z-index:100;background:var(--or);color:var(--or-ink);font-weight:800;padding:10px 16px;border-radius:2px;text-decoration:none}
 .skip:focus{top:12px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:3px;box-shadow:0 0 0 6px var(--char)}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:1.05rem}
+.contact-list a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
