@@ -80,6 +80,8 @@
 .count b{font:900 44px/1 "Heebo",sans-serif;color:var(--brick)}
 .count span{color:var(--mute);font-weight:700}
 .hand{display:flex;align-items:flex-end;gap:6px;margin:0 0 6px;color:#D62718;font:700 clamp(30px,3.4vw,38px)/1 "Amatic SC","Assistant",sans-serif;transform:rotate(-2deg);transform-origin:right bottom}
+.hand.h1{margin-top:26px}
+.hand.h1+.picks{margin-top:8px}
 .hand svg{flex:none;width:58px;height:50px;margin-bottom:-14px}
 .note2{background:var(--char);color:#eee;padding:10px 14px;margin-top:12px;font-size:14px;border-top:4px solid var(--or)}
 /* act 3 */
@@ -143,6 +145,7 @@
     <h2>הבעיה: הלקוח מקבל אתר כללי</h2>
     <p class="lead">הצעת המחיר שלך מדברת על הפרויקט שלו. האתר מדבר על הכול. בחר לקוח וראה מה הוא רואה היום, ומה הוא יראה איתנו.</p>
   </div></div>
+  <p class="hand h1" aria-hidden="true"><span>לחץ על לקוח ותראה מה הוא רואה</span><svg viewBox="0 0 58 50" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M52 6c-18 0-34 8-38 34"/><path d="M25 33l-11 9-6-13"/></svg></p>
   <div class="picks" id="p1" role="group" aria-label="סוג הלקוח"></div>
   <div class="ba">
     <div class="bad-w">
