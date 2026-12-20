@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://situtsites.co.il/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@800;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@800;900&family=Amatic+SC:wght@700&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -79,8 +79,10 @@
 .count{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;margin-top:16px;padding-top:14px;border-top:2px dashed var(--line)}
 .count b{font:900 44px/1 "Heebo",sans-serif;color:var(--brick)}
 .count span{color:var(--mute);font-weight:700}
-.reset{all:unset;cursor:pointer;color:var(--char);text-decoration:underline;font-weight:700;padding:6px 0}
-.reset:focus-visible{outline:3px solid var(--or)}
+.hand{display:flex;align-items:flex-end;gap:6px;margin:0 0 6px;color:#D62718;font:700 clamp(30px,3.4vw,38px)/1 "Amatic SC","Assistant",sans-serif;transform:rotate(-2deg);transform-origin:right bottom}
+.hand.h1{margin-top:26px}
+.hand.h1+.picks{margin-top:8px}
+.hand svg{flex:none;width:58px;height:50px;margin-bottom:-14px}
 .note2{background:var(--char);color:#eee;padding:10px 14px;margin-top:12px;font-size:14px;border-top:4px solid var(--or)}
 /* act 3 */
 .phone-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
@@ -143,6 +145,7 @@
     <h2>הבעיה: הלקוח מקבל אתר כללי</h2>
     <p class="lead">הצעת המחיר שלך מדברת על הפרויקט שלו. האתר מדבר על הכול. בחר לקוח וראה מה הוא רואה היום, ומה הוא יראה איתנו.</p>
   </div></div>
+  <p class="hand h1" aria-hidden="true"><span>לחץ על לקוח ותראה מה הוא רואה</span><svg viewBox="0 0 58 50" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M52 6c-18 0-34 8-38 34"/><path d="M25 33l-11 9-6-13"/></svg></p>
   <div class="picks" id="p1" role="group" aria-label="סוג הלקוח"></div>
   <div class="ba">
     <div class="bad-w">
@@ -166,8 +169,9 @@
   </div></div>
   <div class="grow">
     <div>
+      <p class="hand" aria-hidden="true"><span>לחץ על מייל ותראה מה משתנה באתר</span><svg viewBox="0 0 58 50" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M52 6c-18 0-34 8-38 34"/><path d="M25 33l-11 9-6-13"/></svg></p>
       <div class="mails" id="mails" role="group" aria-label="מיילים לדוגמה מקבלן"></div>
-      <div class="count"><b id="cnt">3</b><span>עמודים באתר של הקבלן</span><button class="reset" id="reset" type="button">להתחיל מחדש</button></div>
+      <div class="count"><b id="cnt">3</b><span>עמודים באתר של הקבלן</span></div>
     </div>
     <div>
       <div class="br" id="site2" aria-live="polite"></div>
@@ -300,7 +304,7 @@ const GEN={hero:'pergola',kick:'א.ב. בנייה ושיפוצים',head:'כל �
   $('site2').innerHTML=page(d,'ab-build.co.il'+(cur?'/'+P[cur].slug:''),tabs);
   $('cnt').textContent=pages.length+1;
  };
- const reset=()=>{pages=base.slice();cur=null;fresh=null;upd=null;mails.querySelectorAll('.mail').forEach(b=>{b.removeAttribute('data-st');b.setAttribute('aria-pressed','false')});$('n2').textContent='לחץ על אחד המיילים כדי לראות מה קורה לאתר.';draw()};
+ const reset=()=>{pages=base.slice();cur=null;fresh=null;upd=null;mails.querySelectorAll('.mail').forEach(b=>{b.removeAttribute('data-st');b.setAttribute('aria-pressed','false')});$('n2').textContent='העמוד נבנה תוך 24 שעות, נשאר באתר ומופיע בגוגל.';draw()};
  mails.addEventListener('click',e=>{
   const b=e.target.closest('.mail');if(!b)return;const m=M[+b.dataset.i];
   pick(mails,+b.dataset.i);b.dataset.st=m.kind=='new'?'נבנה עמוד חדש ✓':'העמוד הקיים עודכן ✓';
@@ -309,7 +313,6 @@ const GEN={hero:'pergola',kick:'א.ב. בנייה ושיפוצים',head:'כל �
   cur=m.to;draw();
   if(innerWidth<900)$('site2').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
  });
- $('reset').addEventListener('click',reset);
  reset();
 }
 
