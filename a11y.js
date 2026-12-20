@@ -25,6 +25,7 @@
     "#a11y-panel .full{display:block;width:100%;margin-bottom:8px}" +
     "#a11y-panel a{display:block;margin-top:10px;color:#9E3B22;font-weight:700}" +
     "html.a11y-contrast #a11y-panel,html.a11y-contrast #a11y-panel *{background:#000!important}" +
+    "@media (max-width:700px){#a11y-panel{bottom:72px;left:12px}#a11y-btn{width:48px;height:48px;bottom:12px;left:12px}#a11y-btn svg{width:26px;height:26px}}" +
     "@media print{#a11y-btn,#a11y-panel{display:none!important}}";
   document.head.appendChild(css);
 

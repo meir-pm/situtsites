@@ -72,6 +72,11 @@ header.nav::after{content:"";display:block;height:5px;background:var(--brick)}
 /* sections */
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.promise{background:rgba(255,255,255,.9);border-inline-start:6px solid var(--brick);padding:clamp(22px,3vw,34px);border-radius:2px}
+.promise-h{font:900 clamp(28px,3.4vw,40px)/1.15 "Heebo",sans-serif;color:var(--brick);margin:0 0 14px}
+.promise ul{list-style:none;padding:0;margin:0}
+.promise li{padding:9px 0;border-top:1px solid var(--line);display:flex;gap:10px;font-weight:600}
+.promise li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--brick) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
 .big{font:900 clamp(56px,9vw,112px)/1 "Heebo",sans-serif;color:var(--brick)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:32px;counter-reset:s}
 @media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -138,3 +143,15 @@ footer a{color:#fff}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:3px;box-shadow:0 0 0 6px var(--char)}
 .contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:1.05rem}
 .contact-list a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* UX pass, Dec 20 */
+.nav nav a.nav-cta{background:var(--or);color:var(--or-ink);font-weight:800}
+.nav nav a.nav-cta:hover{background:#ffcf3f;color:var(--or-ink)}
+.g3{margin-top:28px}
+@media(min-width:821px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.demo-cap{text-align:center;margin:44px auto 0;color:#1E1E1E;opacity:1;font-weight:700;font-size:14px}
+.trades{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.trades a{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:#fff;border:2px solid var(--brick);border-radius:2px;color:var(--brick);font:800 17px "Heebo",sans-serif;text-decoration:none}
+.trades a:hover{background:var(--brick);color:#fff}
+@media(max-width:480px){.logo span{display:block;font-size:11px;padding-inline-start:6px}.logo img{height:28px}.nav nav a.nav-cta{padding:10px 8px}}
+@media(max-width:720px){footer.band a{display:inline-block;padding:10px 2px;line-height:1.3}}

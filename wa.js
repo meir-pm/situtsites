@@ -9,6 +9,7 @@
     "#wa-btn:focus-visible{outline:3px solid #FFC20E!important;outline-offset:3px}" +
     "#wa-btn svg{width:30px;height:30px;fill:#fff!important}" +
     "@media (max-width:700px){footer.band{padding-bottom:96px!important}}" +
+    "@media (max-width:700px){#wa-btn{width:48px;height:48px;bottom:12px;right:12px}#wa-btn svg{width:26px;height:26px}}" +
     "@media print{#wa-btn{display:none!important}}";
   document.head.appendChild(css);
   var a = document.createElement("a");
