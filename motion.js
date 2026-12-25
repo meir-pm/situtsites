@@ -1,5 +1,5 @@
 /* סיתות אתרים - תנועה עדינה בעיצוב "גלריה": תמונות נחשפות בגלילה, תזוזה קלה בתוך המסגרת */
-/* התמונה הראשית: אותו חדר, הסגנון מתחלף. הכפתורים עובדים תמיד, ההחלפה האוטומטית רק כשמותרת תנועה */
+/* התמונה הראשית: אותו חלל מתחלף בין חנות, בית ומשרד. הכפתורים עובדים תמיד, ההחלפה האוטומטית רק כשמותרת תנועה */
 document.addEventListener("DOMContentLoaded", function () {
   var room = document.querySelector(".room");
   if (!room) return;
@@ -35,12 +35,12 @@ document.addEventListener("DOMContentLoaded", function () {
   pause.type = "button";
   pause.className = "pause";
   pause.textContent = "עצירה";
-  pause.setAttribute("aria-label", "עצירת החלפת הסגנונות");
+  pause.setAttribute("aria-label", "עצירת החלפת התמונות");
   box.appendChild(pause);
   function toggle(on) {
     auto = on;
     pause.textContent = on ? "עצירה" : "הפעלה";
-    pause.setAttribute("aria-label", on ? "עצירת החלפת הסגנונות" : "הפעלת החלפת הסגנונות");
+    pause.setAttribute("aria-label", on ? "עצירת החלפת התמונות" : "הפעלת החלפת התמונות");
     if (on) next(); else clearTimeout(timer);
   }
   pause.addEventListener("click", function () { toggle(!auto); });
