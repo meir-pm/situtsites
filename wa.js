@@ -1,7 +1,7 @@
 /* סיתות אתרים - כפתור וואטסאפ צף, מול כפתור הנגישות */
 (function () {
   var PHONE = "972506868361";
-  var MSG = "היי, הגעתי מהאתר של סיתות אתרים ואשמח לשמוע פרטים";
+  var MSG = "היי, הגעתי מהאתר של סיתות ואשמח לשמוע פרטים";
   var css = document.createElement("style");
   css.textContent =
     "#wa-btn{position:fixed;right:16px;bottom:16px;z-index:1000;width:56px;height:56px;border-radius:50%;border:3px solid #fff;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);text-decoration:none!important;outline:none!important}" +
