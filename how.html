@@ -3,120 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>איך זה עובד | סיתות אתרים</title>
-<meta name="claude:search" content="Hebrew marketing page explaining how a web studio for building contractors works, in three interactive parts: a generic contractor site beside a page made for one field of work, messages that each add or improve a field page, and a phone showing the page sent with a quote. Then what each page holds, the process and an FAQ. White, quiet gallery look with interior pictures. A product demo page.">
-<meta name="description" content="לכל תחום עבודה שלכם עמוד משלו באתר. שולחים לנו מייל או וואטסאפ קצר, ותוך 24 שעות העמוד מוכן, נשאר באתר ומופיע בגוגל. ככה זה עובד, עם הדגמה חיה.">
+<title>איך זה עובד | סיתות</title>
+<meta name="claude:search" content="Hebrew page showing how a contractor uses a light management app through a working day and month, with four phone screens, then how to join and common questions. White gallery layout.">
+<meta name="description" content="יום עבודה עם המערכת של סיתות: מי באתר, מה מחכה לכם, למי לחזור ושעות העובדים בסוף החודש. וגם איך מתחילים, ושאלות שקבלנים שואלים.">
 <link rel="canonical" href="https://situtsites.co.il/how.html">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:site_name" content="סיתות אתרים">
-<meta property="og:title" content="איך זה עובד | סיתות אתרים">
-<meta property="og:description" content="לכל תחום עבודה שלכם עמוד משלו באתר. מייל או וואטסאפ קצר, ותוך 24 שעות העמוד מוכן, נשאר באתר ומופיע בגוגל.">
+<meta property="og:site_name" content="סיתות">
+<meta property="og:title" content="איך זה עובד | סיתות">
+<meta property="og:description" content="יום עבודה עם המערכת של סיתות: מי באתר, מה מחכה לכם, למי לחזור ושעות העובדים בסוף החודש. וגם איך מתחילים, ושאלות שקבלנים שואלים.">
 <meta property="og:url" content="https://situtsites.co.il/how.html">
-<meta property="og:image" content="https://situtsites.co.il/og.jpg">
+<meta property="og:image" content="https://situtsites.co.il/og-system.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="system.css">
 <link rel="icon" href="logo/favicon-atarim.svg" type="image/svg+xml">
 <link rel="icon" href="logo/favicon-atarim.png" type="image/png">
 <link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
-<style>
-.acts{display:flex;flex-wrap:wrap;gap:4px 36px;margin-top:28px}
-.acts a{padding-block:10px;text-underline-offset:7px;text-decoration-thickness:1px}
-.act-h{margin-bottom:8px}
-.picks{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
-.picks button{min-height:46px;padding:8px 22px;border:1px solid #b9b5b0;background:#fff;color:var(--ink);cursor:pointer}
-.picks button:hover{border-color:var(--ink)}
-.picks button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.hint{color:var(--mute);margin-top:30px}
-.hint+.picks,.hint+.mails{margin-top:12px}
-/* מסגרת דפדפן */
-.br{background:#fff;border:1px solid #cfccc8;overflow:hidden;font-size:15px;line-height:1.5}
-.br .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
-.br .bar i{width:8px;height:8px;border-radius:50%;background:#d8d5d1}
-.br .bar span{flex:1;margin-inline-start:8px;font-size:13px;color:var(--mute);direction:ltr;text-align:left;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.cnav{display:flex;align-items:center;gap:4px 16px;padding:12px 16px;flex-wrap:wrap}
-.cnav .lg{font-weight:500;font-size:15px;color:var(--ink);margin-inline-end:auto}
-.cnav .lg i{display:none}
-.cnav span{font-size:14px;color:var(--mute);display:flex;gap:5px;align-items:center}
-.cnav span.on{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
-.cnav em{font-style:normal;color:var(--brick);font-size:13px}
-.cnav span.new{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
-@keyframes up{from{opacity:0;transform:translateY(10px)}}
-.chero{overflow:hidden}
-.chero img{aspect-ratio:16/8;object-fit:cover}
-.chero .tx{padding:18px 16px 0}
-.chero .tx small{display:block;color:var(--mute);font-size:14px}
-.chero .tx b{display:block;font-weight:500;font-size:clamp(19px,1.7vw,23px);line-height:1.3;margin-top:2px}
-.cbody{padding:10px 16px 20px;display:grid;gap:14px}
-.cbody .sub,.cq{color:var(--mute)}
-.cbody h4{margin:6px 0 -6px;font-size:14px;font-weight:500}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.tiles img{aspect-ratio:4/3;object-fit:cover}
-.tiles figcaption{display:block;font-size:13px;line-height:1.35;padding-top:6px;color:var(--mute)}
-.cgo{background:var(--ink);color:#fff;padding:11px;text-align:center}
-.br img{animation:show .6s ease both}
-@keyframes show{from{opacity:0}}
-/* חלק 1 */
-.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(20px,3vw,44px);align-items:start}
-.lab{display:block;font-weight:500;margin-bottom:12px}
-.lab.bad{color:var(--mute);font-weight:400}
-.verdict{margin-top:14px;color:var(--mute)}
-.verdict.good{color:var(--ink)}
-.ba+.note{margin-top:24px}
-/* חלק 2 */
-.grow{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:32px clamp(24px,4vw,64px);align-items:start}
-.mails{border-bottom:1px solid var(--line)}
-.mail{display:block;width:100%;text-align:right;cursor:pointer;background:none;border:0;border-top:1px solid var(--line);padding:18px 0;font-size:16px;color:var(--mute)}
-.mail small{display:block;font-size:16px;font-weight:500;color:var(--ink)}
-.mail:hover small{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
-.mail[aria-pressed=true]{border-top-color:var(--ink)}
-.mail[data-st] small::after{content:"  " attr(data-st);color:var(--brick);font-weight:400;font-size:14px}
-.count{display:flex;gap:12px;align-items:baseline;margin-top:24px}
-.count b{font-size:46px;font-weight:400;line-height:1}
-.count span,.note2{color:var(--mute)}
-.note2{margin-top:14px;max-width:52ch}
-/* חלק 3 */
-.phone-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:44px clamp(32px,6vw,100px);align-items:center}
-.phone-wrap p:not(.lead){margin-top:16px}
-.phone{width:min(100%,336px);margin-inline:auto;border:1px solid #bdb9b4;border-radius:40px;padding:10px}
-.pscr{background:#f5f4f2;border-radius:30px;overflow:hidden;height:600px;display:flex;flex-direction:column;font-size:15px;line-height:1.45}
-.ptop{display:flex;align-items:center;gap:10px;padding:16px 18px;border-bottom:1px solid var(--line);background:#fff}
-.ptop i{width:34px;height:34px;border-radius:50%;background:#d8d5d1;flex:none}
-.ptop b{display:block;font-weight:500;font-size:15px}
-.ptop small{font-size:13px;color:var(--mute)}
-.chat{flex:1;padding:16px 14px;display:flex;flex-direction:column;gap:10px;overflow:auto}
-.bub{max-width:88%;background:#fff;border-radius:14px;padding:10px 13px}
-.bub.me{align-self:flex-start}
-.bub.them{align-self:flex-end;background:#e4e1dd}
-.bub time{display:block;font-size:13px;color:#6b6763;text-align:left}
-.lnk{display:block;width:100%;text-align:right;cursor:pointer;margin-top:9px;padding:0 0 9px;border:1px solid var(--line);background:#fff;font-size:15px;line-height:1.4}
-.lnk:hover{border-color:var(--ink)}
-.lnk img{aspect-ratio:2;object-fit:cover}
-.lnk span{display:block;padding:10px 11px 2px;font-weight:500}
-.lnk small{display:block;padding-inline:11px;color:var(--mute);direction:ltr;text-align:left;font-size:13px}
-.pview{flex:1;overflow:auto;background:#fff}
-.pview .back{display:block;width:100%;text-align:right;cursor:pointer;padding:13px 16px;border:0;border-bottom:1px solid var(--line);background:#fff;font-size:15px}
-.pview .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-/* מהפנייה ועד הקישור */
-.list{margin-top:clamp(28px,3.5vw,52px)}
-.li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:6px 24px;padding:24px 0;border-top:1px solid var(--line)}
-.li:last-child{border-bottom:1px solid var(--line)}
-.li .t{color:var(--mute)}
-.li h3{font-size:19px}
-.li p{margin-top:4px}
-@media(max-width:860px){.ba,.grow,.phone-wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<script src="motion.js"></script>
 </head>
 <body>
 
 <a class="skip" href="#main">דלגו לתוכן</a>
 <header class="in top">
-  <a class="logo" href="/" aria-label="סיתות אתרים לקבלנים, לדף הבית"><img src="logo/situt.svg" alt="" width="95" height="36"></a>
+  <a class="logo" href="/" aria-label="סיתות, לדף הבית"><img src="logo/situt.svg" alt="" width="95" height="36"></a>
   <nav aria-label="ניווט ראשי">
     <a href="how.html" aria-current="page">איך זה עובד</a>
     <a href="pricing.html">מחירים</a>
@@ -125,197 +37,17 @@
   </nav>
 </header>
 
-<section id="main" class="band blue"><div class="in">
-  <h1>לכל תחום שאתם עובדים בו, עמוד משלו באתר.</h1>
-  <p class="lead">אתם אומרים לנו איזה תחום להדגיש, במייל או בוואטסאפ של שתי שורות, ותוך 24 שעות יש לו עמוד באתר שלכם. העמוד נשאר, מופיע בגוגל, ומתאים לכל הצעת מחיר שתשלחו בתחום הזה. הנה זה בשלושה חלקים:</p>
-  <nav class="acts" aria-label="חלקי ההדגמה">
-    <a href="#act1">הבעיה: אתר כללי</a>
-    <a href="#act2">מה אנחנו עושים</a>
-    <a href="#act3">איך משתמשים בעמוד</a>
-  </nav>
-</div></section>
-
-<section class="band" id="act1"><div class="in">
-  <div class="act-h">
-    <h2>הבעיה: אתר כללי שמערבב את כל התחומים</h2>
-    <p class="lead">דירות, משרדים ובתים פרטיים הם עולמות שונים, אבל באתר רגיל הכול מופיע יחד. בחרו תחום וראו איך הוא נראה היום, ואיך הוא נראה כשיש לו עמוד משלו.</p>
-  </div>
-  <p class="hint">לחצו על תחום ותראו את העמוד שלו</p>
-  <div class="picks" id="p1" role="group" aria-label="תחום העבודה"></div>
-  <div class="ba">
-    <div class="bad-w">
-      <span class="lab bad">היום: האתר הכללי</span>
-      <div class="br" id="gen"></div>
-      <p class="verdict">כל התחומים יחד. קשה להבין במה אתם באמת חזקים.</p>
-    </div>
-    <div>
-      <span class="lab good">איתנו: עמוד לתחום</span>
-      <div class="br" id="tail" aria-live="polite"></div>
-      <p class="verdict good">רואים מיד קבלן שמתמחה בתחום.</p>
-    </div>
-  </div>
-  <p class="note">דוגמה להמחשה, לא קבלן אמיתי. התמונות הן הדמיות.</p>
-</div></section>
-
-<section class="band con" id="act2"><div class="in">
-  <div class="act-h">
-    <h2>מה אנחנו עושים: האתר גדל תחום אחרי תחום</h2>
-    <p class="lead">לחצו על מייל של קבלן וראו מה קורה לאתר שלו. תחום חדש מקבל עמוד חדש. תחום שכבר יש לו עמוד מתחזק בעוד עבודות.</p>
-  </div>
-  <div class="grow">
-    <div>
-      <p class="hint">לחצו על מייל ותראו מה משתנה באתר</p>
-      <div class="mails" id="mails" role="group" aria-label="מיילים לדוגמה מקבלן"></div>
-      <div class="count"><b id="cnt">3</b><span>עמודים באתר של הקבלן</span></div>
-    </div>
-    <div>
-      <div class="br" id="site2" aria-live="polite"></div>
-      <div class="note2" id="n2">העמוד נבנה תוך 24 שעות, נשאר באתר ומופיע בגוגל.</div>
-    </div>
-  </div>
-</div></section>
-
-<section class="band" id="act3"><div class="in phone-wrap">
-  <div>
-    <div class="act-h">
-      <h2>איך משתמשים בעמוד: קישור אחד עם הצעת המחיר</h2>
-    </div>
-    <p class="lead">ניגשים לעבודה במשרדים? שולחים את הצעת המחיר כמו תמיד, ומוסיפים קישור לעמוד המשרדים. בעמוד יש עבודות מהתחום, המלצה מהתחום וכפתור לצעד הבא.</p>
-    <p>כשמשווים בין שלוש הצעות, לקבלן שמראה ניסיון בתחום יש יתרון. ואותו עמוד מתאים גם להצעה הבאה במשרדים.</p>
-    <p class="mute">לחצו על הקישור בטלפון כדי לפתוח אותו.</p>
-  </div>
-  <div class="phone"><div class="pscr" id="ph"></div></div>
-</div></section>
-
-<section class="band con"><div class="in">
-  <h2>מה יש בכל עמוד שאנחנו בונים</h2>
-  <p class="lead">המבנה והמיתוג שלכם נשארים. התוכן נבנה סביב תחום אחד.</p>
-  <div class="grid">
-    <div class="card"><h3>הכותרת והמסר</h3><p>משפט פתיחה שמדבר על התחום, לא על "כל סוגי עבודות הבנייה".</p></div>
-    <div class="card"><h3>עבודות מהתחום</h3><p>רק פרויקטים מאותו תחום, עם סוג העבודה, הגודל והאזור.</p></div>
-    <div class="card"><h3>היתרונות שחשובים בתחום</h3><p>בשיפוץ דירות: לוח זמנים וניקיון. בבנייה פרטית: ליווי מול רשויות. בעסקים: עבודת לילה ופתיחה בתאריך.</p></div>
-    <div class="card"><h3>המלצה מהתחום</h3><p>המלצה על עבודה מאותו סוג, מתוך ההמלצות שכבר קיבלתם.</p></div>
-    <div class="card"><h3>הצעד הבא</h3><p>"תיאום סיור בדירה" או "פגישה על התוכניות". כפתור שמתאים לדרך שבה מתחילים עבודה בתחום.</p></div>
-    <div class="card"><h3>עמוד קבוע, גם בגוגל</h3><p>כל עמוד נשאר באתר עם כתובת משלו. הוא מביא פניות מגוגל, ואפשר לצרף אותו לכל הצעת מחיר בתחום.</p></div>
-  </div>
-</div></section>
-
-<section class="band"><div class="in">
-  <h2>מהבחירה בתחום ועד העמוד</h2>
-  <div class="list">
-    <div class="li"><span class="t">אתם בוחרים</span><div><h3>איזה תחום להדגיש עכשיו</h3><p class="mute">תחום שאתם רוצים בו יותר עבודות, או תחום של עבודה שאתם ניגשים אליה השבוע.</p></div></div>
-    <div class="li"><span class="t">דקה מכם</span><div><h3>שולחים לנו מייל או וואטסאפ</h3><p class="mute">כמה מילים מספיקות. אם יש לכם תמונות מעבודות בתחום, מצרפים. מענה מאיתנו תוך שעתיים.</p></div></div>
-    <div class="li"><span class="t">תוך 24 שעות</span><div><h3>העמוד מוכן</h3><p class="mute">אנחנו בוחרים עבודות, מנסחים כותרת ויתרונות, מתאימים המלצה וכפתור פנייה, ושולחים לכם לאישור. אם לתחום כבר יש עמוד, אנחנו משפרים אותו.</p></div></div>
-    <div class="li"><span class="t">אתם שולחים</span><div><h3>העמוד עובד בשבילכם</h3><p class="mute">מצרפים אותו לכל הצעת מחיר בתחום. בין הצעה להצעה הוא נשאר באתר ומופיע בגוגל למי שמחפש את התחום.</p></div></div>
-  </div>
-</div></section>
-
-<section class="band con"><div class="in two">
-  <div>
-    <h2>שאלות שקבלנים שואלים</h2>
-    <p class="lead">לא מצאת תשובה? <a href="pricing.html#contact">דבר איתנו ישירות</a>.</p>
-  </div>
-  <div>
-    <details><summary>ואם עשיתי רק עבודה אחת או שתיים בתחום?</summary><p>זה מספיק כדי להתחיל. מציגים את מה שעשיתם באמת, ומוסיפים עבודות קרובות שמראות את אותן יכולות. כל עבודה והמלצה בעמוד הן אמיתיות, והוא מתחזק עם כל פרויקט חדש.</p></details>
-    <details><summary>אני צריך לדעת להשתמש במחשב?</summary><p>לא. מייל או וואטסאפ של כמה שורות מספיק. את כל העבודה הטכנית אנחנו עושים.</p></details>
-    <details><summary>מה אם אין לי עדיין תמונות טובות?</summary><p>בונים את אתר הבסיס עם מה שיש, ומוסיפים בכל פעם שאתם מסיימים עבודה. ככל שהאוסף גדל, העמודים נעשים מדויקים יותר.</p></details>
-    <details><summary>כמה עמודים אפשר לבקש בחודש?</summary><p>בריטיינר אין הגבלה. כל תחום שאתם עובדים בו יכול לקבל עמוד משלו, או שיפור לעמוד קיים, תוך 24 שעות.</p></details>
-    <details><summary>אפשר אתר בלי ריטיינר?</summary><p>כן. אתר סטטי מקצועי, בתשלום חד פעמי, בלי התחייבות חודשית. אפשר להצטרף לריטיינר מתי שתרצו.</p></details>
-    <details><summary>מתי פותחים עמוד חדש, ומתי משפרים עמוד קיים?</summary><p>עבודה נוספת באותו תחום נכנסת לעמוד הקיים: רק מוסיפים לו, בלי למחוק ובלי לשנות את המסר. כשהעבודה שונה באמת, למשל מרפאה במקום משרד, פותחים עמוד חדש. כך כל עמוד נשאר יציב, והאתר מתרחב עם הזמן.</p></details>
-    <details><summary>מה קורה לאתר הראשי?</summary><p>האתר הראשי נשאר, מפנה לעמודים של כל התחומים ומציג את הפרויקטים האחרונים. בעמודים אין פרטים אישיים של לקוחות, רק סוג הפרויקט והאזור.</p></details>
-  </div>
-</div></section>
-
-<section class="band blue"><div class="in" >
-  <h2>מוכנים שהאתר יתחיל לעבוד בשבילכם?</h2>
-  <p class="lead">אתר בסיס, ואם תרצו, ריטיינר חודשי עם עמוד לכל תחום.</p>
-  <div class="ctas"><a class="btn or" href="pricing.html">לחבילות ולמחירים</a></div>
-</div></section>
+<main id="main"><div class="in intro"><h1>נכנסים בבוקר, ורואים מה צריך אתכם היום. <span>את השאר המערכת זוכרת.</span></h1></div><section class="in" aria-label="יום עבודה עם המערכת"><div class="day" style="margin-top:0"><div><div class="ph"><img src="img/app-home.jpg" width="780" height="1688" alt="מסך הבית עם העובדים שבאתר ומה שצריך טיפול"></div><h3>בבוקר</h3><p>מי כבר באתר, מי לא החתים, ומה מחכה לתשובה שלכם.</p></div><div><div class="ph"><img src="img/app-projects.jpg" width="780" height="1688" alt="רשימת פרויקטים פתוחים"></div><h3>במשך היום</h3><p>כל עובד רואה רק את הפרויקטים שלו, ושולח מהשטח תעודות וצילומים.</p></div><div><div class="ph"><img src="img/app-leads.jpg" width="780" height="1688" alt="רשימת לידים לחזור אליהם"></div><h3>בין לבין</h3><p>למי הבטחתם לחזור, ואיזו הצעת מחיר עוד לא נשלחה.</p></div><div><div class="ph"><img src="img/app-hours.jpg" width="780" height="1688" alt="שעות העובדים בחודש"></div><h3>בסוף החודש</h3><p>השעות מסוכמות לפי עובד ולפי פרויקט, ויורדות לאקסל.</p></div></div><p class="fine">מסכים מהמערכת, עם נתונים לדוגמה.</p></section>
+<section class="in sec"><h2>איך מתחילים</h2><ol class="steps">
+<li><h3>רואים אותה יחד</h3><p>שיחה קצרה, שבה מראים לכם את המערכת ובודקים אם היא מתאימה.</p></li>
+<li><h3>פותחים את העסק</h3><p>מקבלים מאיתנו קוד, נרשמים עם מייל וסיסמה ומוסיפים שם ולוגו. כל עובד מקבל קישור אישי.</p></li>
+<li><h3>אנחנו מקימים את האתר</h3><p>שולחים לנו תמונות וכמה מילים על העסק, ואנחנו בונים את האתר. הוא עולה על הדומיין שלכם, ואם אין לכם, קונים אחד ב-94 ₪ לשנה.</p></li></ol></section>
+<section class="in sec two"><h2>שאלות שקבלנים שואלים</h2><div><details><summary>אני עובד לבד. זה מתאים לי?</summary><p>כן. מסמנים שאין עובדים, וכל מה שקשור אליהם לא מופיע.</p></details><details><summary>העובדים רואים מחירים?</summary><p>לא. עובד רואה רק את הפרויקטים שלו ואת השעות שלו.</p></details><details><summary>מישהו אחר רואה את הנתונים שלי?</summary><p>כל עסק מופרד מהאחרים, ועסק אחר לא רואה את הנתונים שלכם.</p></details><details><summary>המערכת גמורה?</summary><p>לא. היא עובדת, ואנחנו ממשיכים לבנות אותה יחד עם הקבלנים שמשתמשים בה.</p></details><details><summary>כמה זה עולה?</summary><p>השירות בחינם, כי המערכת עדיין בבנייה. רק אם אין לכם דומיין, צריך לקנות אחד ב-94 ₪ לשנה. <a href="pricing.html">למחירים</a></p></details><details><summary>אפשר לבקש שינויים?</summary><p>כן. כותבים לנו בוואטסאפ מה חסר או מה לא נוח, ואנחנו אומרים לכם אם אפשר ומתי.</p></details><details><summary>יומן הכסף מתמלא לבד?</summary><p>לא. הוא ידני: אתם רושמים כל סכום שמגיע לכם או שאתם חייבים, ומסמנים כשהוא שולם. אין חיבור לבנק או לתוכנת החשבוניות.</p></details><details><summary>היא מוציאה חשבוניות?</summary><p>לא. ממשיכים עם תוכנת החשבוניות ועם רואה החשבון שלכם.</p></details><details><summary>צריך אינטרנט?</summary><p>כן, המערכת עובדת עם חיבור לאינטרנט.</p></details></div></section><section class="in sec two end"><h2>נראה לכם אותה, ותחליטו.</h2><div><p>בלי התחייבות. כתבו לנו בוואטסאפ, ונענה תוך שעתיים.</p><div class="acts"><a class="btn" href="https://wa.me/972506868361?text=%D7%94%D7%99%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%9C%20%D7%A1%D7%99%D7%AA%D7%95%D7%AA%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A8%D7%90%D7%95%D7%AA%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA" target="_blank" rel="noopener">דברו איתנו בוואטסאפ</a><a class="go" href="pricing.html">למחירים</a></div></div></section></main>
 
 <footer><div class="in">
-  <span>סיתות אתרים · <a href="tel:+972506868361"><bdi dir="ltr">050-686-8361</bdi></a> · <a href="mailto:situtsites@gmail.com"><bdi dir="ltr">situtsites@gmail.com</bdi></a></span>
+  <span>סיתות · <a href="tel:+972506868361"><bdi dir="ltr">050-686-8361</bdi></a> · <a href="mailto:situtsites@gmail.com"><bdi dir="ltr">situtsites@gmail.com</bdi></a></span>
   <nav aria-label="קישורים נוספים"><a href="contractors.html">לפי סוג קבלן</a><a href="guides.html">מדריכים לקבלנים</a><a href="accessibility.html">הצהרת נגישות</a></nav>
 </div></footer>
-
-<script>
-{
-/* תמונות ההדגמה: הדמיות */
-const IMG={kitchen:'apartment',villa:'house',living:'near-home',shop:'near-shop',office:'space-office'};
-const svg=k=>`<img src="img/${IMG[k]||k}-800.jpg" width="800" height="534" alt="">`;
-const page=(d,url,tabs)=>`<div class="bar"><i></i><i></i><i></i><span>${url}</span></div>`+
- `<div class="cnav"><span class="lg"><i></i>א.ב. בנייה ושיפוצים</span>${tabs||''}</div>`+
- `<div class="chero">${svg(d.hero)}<div class="tx"><small>${d.kick}</small><b>${d.head}</b></div></div>`+
- `<div class="cbody"><p class="sub">${d.sub}</p><h4>${d.ph||'עבודות דומות שביצענו'}</h4><div class="tiles">${d.p.map(p=>`<figure>${svg(p[0])}<figcaption>${p[1]}</figcaption></figure>`).join('')}</div>`+
- (d.q?`<p class="cq">${d.q}</p>`:'')+`<div class="cgo">${d.go}</div></div>`;
-const $=i=>document.getElementById(i);
-const pick=(el,i)=>el.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j==i));
-
-/* pages */
-const P={
- dira:{slug:'shiputz-dirot',tab:'שיפוץ דירות',hero:'kitchen',kick:'שיפוץ דירות בגוש דן',head:'משפצים את הדירה שלכם בזמן, ומשאירים אותה נקייה כל ערב',sub:'לוח זמנים כתוב מראש, ניקיון יומי, וקבלן אחד שאחראי על הכול.',p:[['kitchen','מטבח, רמת גן'],['bath','חדר רחצה, גבעתיים'],['living','שיפוץ 4 חדרים, חולון']],q:'"סיימו שבוע לפני הזמן, והדירה הייתה נקייה כל ערב."',go:'תיאום סיור בדירה'},
- prati:{slug:'bayit-prati',tab:'בנייה פרטית',hero:'villa',kick:'בנייה פרטית בשרון',head:'הבית הפרטי שלכם, מההיתר ועד המפתח',sub:'ליווי צמוד מול אדריכל, מהנדס ורשויות, ואחריות כתובה.',p:[['villa','וילה, כפר יונה'],['ext','תוספת קומה, הוד השרון'],['pergola','חצר ופרגולה, אבן יהודה']],q:'"ליוו אותנו מול העירייה כשאנחנו לא הבנו כלום."',go:'פגישה על התוכניות'},
- misradim:{slug:'shiputz-misradim',tab:'שיפוץ משרדים',hero:'office',kick:'שיפוץ משרדים ועסקים',head:'משרד מוכן לעבודה בתאריך שסגרנו, בלי לעצור את העסק',sub:'עבודות לילה וסופי שבוע, ממשק אחד מול ההנהלה, ולוח זמנים חתום.',p:[['office','קומת משרדים, הרצליה'],['shop','סניף קמעונאי, ראשון'],['office','משרד רואי חשבון, רעננה']],q:'"פתחנו בתאריך המתוכנן, בלי יום עבודה אחד שהלך לאיבוד."',go:'שיחה עם מנהל פרויקט'},
- mirpaot:{slug:'shiputz-mirpaot',tab:'שיפוץ מרפאות',hero:'clinic',kick:'שיפוץ מרפאות וקליניקות',head:'מרפאה שעומדת בכל הדרישות, מוכנה לקבל מטופלים',sub:'תכנון נכון של צנרת, חשמל ותאורה לציוד רפואי, ועבודה מסודרת מול הרשויות.',p:[['clinic','מרפאת שיניים, כפר סבא'],['clinic','קליניקה, פתח תקווה'],['office','מכון פיזיותרפיה, רעננה']],q:'"חשבו על כל נקודת חשמל של הציוד עוד לפני שהתחלנו."',go:'סיור במקום'}
-};
-const GEN={hero:'pergola',kick:'א.ב. בנייה ושיפוצים',head:'כל עבודות הבנייה והשיפוצים',sub:'איכות, מקצועיות ואמינות. ניסיון של שנים בכל סוגי העבודות.',ph:'הגלריה שלנו',p:[['pergola','פרגולה'],['villa','וילה'],['shop','חנות']],go:'צור קשר'};
-
-/* act 1 */
-{
- const L=[['שיפוץ דירות','dira'],['שיפוץ משרדים','misradim'],['בנייה פרטית','prati']];
- const p1=$('p1');
- p1.innerHTML=L.map((l,i)=>`<button type="button" data-i="${i}">${l[0]}</button>`).join('');
- $('gen').innerHTML=page(GEN,'ab-build.co.il','<span class="on">בית</span><span>עבודות</span><span>צור קשר</span>');
- const show=i=>{const d=P[L[i][1]];$('tail').innerHTML=page(d,'ab-build.co.il/'+d.slug,`<span>בית</span><span class="on">${d.tab}</span>`);pick(p1,i)};
- p1.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
- show(0);
-}
-
-/* act 2 */
-{
- const M=[
-  {to:'misradim',kind:'new',subj:'תחום חדש: משרדים',txt:'אנחנו רוצים יותר עבודות במשרדים. סיימנו עכשיו משרד של 300 מ"ר ברעננה, בלי לעצור להם את העבודה.'},
-  {to:'mirpaot',kind:'new',subj:'תחום חדש: מרפאות',txt:'ניגשים השבוע למרפאה. כבר עשינו מרפאת שיניים בכפר סבא, כולל כל החשמל לציוד.'},
-  {to:'dira',kind:'upd',subj:'עוד עבודה בשיפוץ דירות',txt:'סיימנו דירת 4 חדרים בגבעתיים. המשפחה גרה בדירה בזמן השיפוץ. מצרף תמונות.'}
- ];
- const base=['dira','prati'];
- let pages, cur, fresh, upd;
- const mails=$('mails');
- mails.innerHTML=M.map((m,i)=>`<button class="mail" type="button" data-i="${i}"><small>${m.subj}</small>${m.txt}</button>`).join('');
- const draw=()=>{
-  const tabs='<span'+(cur?'':' class="on"')+'>בית</span>'+pages.map(k=>`<span class="${[k==cur?'on':'',k==fresh?'new':''].join(' ').trim()}">${P[k].tab}${k==fresh?'<em>חדש</em>':k==upd?'<em>עודכן</em>':''}</span>`).join('');
-  let d;
-  if(!cur){d={hero:'living',kick:'א.ב. בנייה ושיפוצים',head:'בונים ומשפצים בגוש דן והשרון',sub:'בחרו את סוג הפרויקט שלכם בתפריט, וראו עבודות שעשינו בדיוק בתחום הזה.',ph:'פרויקטים אחרונים',p:pages.slice(-3).map(k=>[P[k].p[0][0],P[k].p[0][1]]),go:'דברו איתנו'}}
-  else{d=Object.assign({},P[cur]);if(cur==upd){d.p=[['living','דירת 4 חדרים, גבעתיים · חדש'],...P.dira.p.slice(0,2)];d.sub=P.dira.sub+' עובדים בשלבים, גם כשגרים בדירה.'}}
-  $('site2').innerHTML=page(d,'ab-build.co.il'+(cur?'/'+P[cur].slug:''),tabs);
-  $('cnt').textContent=pages.length+1;
- };
- const reset=()=>{pages=base.slice();cur=null;fresh=null;upd=null;mails.querySelectorAll('.mail').forEach(b=>{b.removeAttribute('data-st');b.setAttribute('aria-pressed','false')});$('n2').textContent='העמוד נבנה תוך 24 שעות, נשאר באתר ומופיע בגוגל.';draw()};
- mails.addEventListener('click',e=>{
-  const b=e.target.closest('.mail');if(!b)return;const m=M[+b.dataset.i];
-  pick(mails,+b.dataset.i);b.dataset.st=m.kind=='new'?'נבנה עמוד חדש ✓':'העמוד הקיים עודכן ✓';
-  if(m.kind=='new'){if(!pages.includes(m.to))pages.push(m.to);fresh=m.to;upd=null;$('n2').textContent='תחום חדש, עמוד חדש. נבנה תוך 24 שעות, נשאר באתר ומופיע בגוגל.'}
-  else{upd=m.to;fresh=null;$('n2').textContent='לתחום הזה כבר יש עמוד, אז אנחנו מוסיפים לו את העבודה החדשה. כל קישור ששלחתם קודם מוביל לעמוד שרק השתפר.'}
-  cur=m.to;draw();
-  if(innerWidth<900)$('site2').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
- });
- reset();
-}
-
-/* act 3 */
-{
- const ph=$('ph'),d=P.misradim;
- const chat=()=>{ph.innerHTML=`<div class="ptop"><i></i><div><b>א.ב. בנייה ושיפוצים</b><small>מחובר/ת</small></div></div><div class="chat">`+
-  `<div class="bub them">היי, מחכה להצעה למשרד<time>09:02</time></div>`+
-  `<div class="bub me">בוקר טוב! מצורפת הצעת המחיר לשיפוץ המשרד ברעננה. כאן אפשר לראות משרדים שעשינו, כולל עבודה בלילות:`+
-  `<button class="lnk" type="button" id="lnk">${svg('office')}<span>${d.head}</span><small>ab-build.co.il/${d.slug}</small></button><time>09:40</time></div>`+
-  `<div class="bub me">קובץ: הצעת מחיר, שיפוץ משרד.pdf<time>09:40</time></div></div>`;
-  $('lnk').addEventListener('click',open)};
- const open=()=>{ph.innerHTML=`<div class="pview"><button class="back" type="button" id="bk">→ חזרה לשיחה</button><div class="br" style="border:0;border-radius:0;box-shadow:none">${page(d,'ab-build.co.il/'+d.slug,'')}</div></div>`;
-  $('bk').addEventListener('click',chat);$('bk').focus()};
- chat();
-}
-}
-</script>
 <script src="a11y.js"></script>
 <script src="wa.js"></script>
 </body>
