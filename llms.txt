@@ -25,3 +25,5 @@
 - [אתר לקבלן בנייה פרטית](https://situtsites.co.il/private-home-builder-website.html): איך משפחה שבונה בית בוחרת קבלן
 - [אתר לקבלן מיזוג אוויר](https://situtsites.co.il/hvac-contractor-website.html): מה לקוחות בודקים לפני שהם בוחרים מי יתקין מיזוג
 - [אתר לקבלן איטום](https://situtsites.co.il/waterproofing-contractor-website.html): איך מוכיחים ללקוח שהרטיבות לא תחזור
+- [תנאי שימוש](https://situtsites.co.il/terms.html): תנאי השימוש במערכת ובאתר
+- [מדיניות פרטיות](https://situtsites.co.il/privacy.html): איזה מידע נשמר, למה ומי רואה אותו

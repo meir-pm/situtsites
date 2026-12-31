@@ -241,3 +241,11 @@ html.a11y-contrast #wa-btn,html.a11y-contrast #a11y-btn{border:2px solid #fff!im
 .toc a{padding-block:9px}
 }
 @media(max-width:520px){.row2,.pg{grid-template-columns:minmax(0,1fr)}}
+
+/* טבלה בעמוד מסמך */
+.doc .tw{margin-top:20px}
+.doc table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.6}
+.doc th,.doc td{padding:12px 0 12px 20px;text-align:right;vertical-align:top;font-weight:400;border-bottom:1px solid #d9d6d2}
+.doc thead th{color:var(--mute)}
+.doc tbody th{font-weight:500;width:24%}
+@media(max-width:600px){.doc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.doc tr{display:block;padding:12px 0;border-bottom:1px solid #d9d6d2}.doc tbody th,.doc tbody td{display:block;width:auto;padding:0;border:0}.doc td:last-child{color:var(--mute)}}
